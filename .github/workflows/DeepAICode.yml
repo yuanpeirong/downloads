@@ -11,7 +11,7 @@ env:
   FILE_NAME: DeepAI-Code-0.3.58-x64
 
 jobs:
-  windows_mingw64_static_release:
+  windows_downloads_DeepAICode:
     runs-on: windows-latest
     timeout-minutes: 300
 
@@ -19,7 +19,7 @@ jobs:
     - name: down
       run: |
         cd ..  #Directory: D:\a\downloads
-        curl -L --fail --retry 3 --connect-timeout 30 -o ${{env.FILE_NAME}}.exe https://download.qt.io/official_releases/jom/jom.zip
+        curl -L --fail --retry 3 --connect-timeout 30 -o ${{env.FILE_NAME}}.exe https://deepai-code-downloads.kmbaragona.workers.dev/deepai-code/releases/${{env.FILE_NAME}}.exe
 
     # 打包
     - name: Package binaries
