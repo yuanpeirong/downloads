@@ -1,4 +1,4 @@
-name: DeepAICode
+name: ClaudeExeZst
 
 #on: workflow_dispatch
 on: [push, pull_request]
